@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO -->
+    <meta name="description" content="CSE 69_E class resource hub with trackers, routine, student portal, announcements and shared drives">
+    <meta name="keywords" content="CSE 69_E, DIU Student Portal, Routine Scrapper, Trackers">
+    <meta name="author" content="Tamim Zarif">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSE 69_E Resource Hub | v1</title>
+
+    
+    <link rel="icon" type="image/png" href="https://studentportal.diu.edu.bd/favicon.ico">
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>CSE 69_E Resource Hub</h1>
+    <p class="subtitle">All academic resources in one place</p>
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-toggle">
+        <i class="fa-regular fa-moon"></i>
+        <label class="switch">
+            <input type="checkbox" id="darkToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+</header>
+
+<!-- MAIN LINKS -->
+<section class="links">
+
+    <!-- Trackers -->
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/1lyQAscx8b0Y2AAp9Abe2ygF_2htCA0Kl88gcaZxM3hg/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        Phy Theory Tracker
+    </a>
+
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/1YOijZbKB4099LeQJk_QnmB8H-omhN-x1HUWqjI29R0A/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        EC Theory Tracker
+    </a>
+
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/12uekHc4qKnOO2lLn92JIBpWYMAbHIYIUQkhkNEjj1YA/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        DS Theory Tracker
+    </a>
+
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/1lksaryCDewzcY6EE08xNiAYvVYFuOaGv2i84ziLzk3I/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        DS Lab Tracker
+    </a>
+
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/1OzIvjMyG8hoDj9mSny-02zb6b-xLTb8rMmE4KrnFcpw/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        EC Lab Tracker
+    </a>
+
+    <a class="link-box" target="_blank" href="https://docs.google.com/spreadsheets/d/1KrEkJy9xqXzeuOBtolnjJSZ89tSSqRP4Cf6SFfp-p0U/edit">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg">
+        Phy Lab Tracker
+    </a>
+
+    <!-- Routine -->
+    <a class="link-box" target="_blank" href="https://routine.zohirrayhan.me/">
+        <img src="https://routine.zohirrayhan.me/static/logo.png">
+        Routine Scrapper
+    </a>
+
+    <!-- Student Portal -->
+    <a class="link-box" target="_blank" href="https://studentportal.diu.edu.bd/">
+        <img src="https://studentportal.diu.edu.bd/favicon.ico">
+        Student Portal
+    </a>
+
+</section>
+
+<!-- SHARED DRIVE -->
+<section class="card">
+    <h3><i class="fa-solid fa-folder-open"></i> Shared Drive Links</h3>
+    <p>Central place for notes, slides, lab files & resources.</p>
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="card">
+    <h3><i class="fa-solid fa-bullhorn"></i> Announcements</h3>
+    <ul>
+        
+        <li>DS Lab submission deadline updated</li>
+        <li>Quiz routine will be announced soon</li>
+        <li>Website v2 features under planning</li>
+
+    </ul>
+</section>
+
+<footer>
+    <p><i class="fa-solid fa-chart-line"></i> Visitors: <span id="counter">0</span></p>
+    <p class="version">Version: v1</p>
+    <p class="credit">
+        Designed by <a href="https://portfolio.zarif.top/" target="_blank">Tamim Zarif</a>
+    </p>
+</footer>
+
+</div>
+
+<!-- JS -->
+<script>
+
+let count = localStorage.getItem("visitCount");
+count = count ? Number(count) + 1 : 1;
+localStorage.setItem("visitCount", count);
+document.getElementById("counter").innerText = count;
+
+
+document.getElementById("darkToggle").addEventListener("change", () => {
+    document.body.classList.toggle("dark");
+});
+</script>
+
+</body>
+</html>

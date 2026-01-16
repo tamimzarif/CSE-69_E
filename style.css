@@ -1,0 +1,162 @@
+:root{
+    --bg:#FAF8F4;
+    --card:#EFE7D8;
+    --primary:#5C84B8;
+    --accent:#D6E4F0;
+    --text:#1F2933;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Lato', sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    display:flex;
+    justify-content:center;
+    padding:22px;
+}
+
+body.dark{
+    --bg:#121212;
+    --card:#1f1f1f;
+    --accent:#2c2c2c;
+    --text:#f1f1f1;
+}
+
+.container{
+    max-width:1020px; /* slightly reduced */
+    width:100%;
+}
+
+/* Header */
+header{
+    text-align:center;
+    margin-bottom:26px;
+}
+
+h1{
+    font-size:2.1rem; /* reduced */
+}
+
+.subtitle{
+    font-size:14px;
+    opacity:0.75;
+}
+
+/* Dark Toggle */
+.dark-toggle{
+    margin-top:10px;
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    align-items:center;
+}
+
+.switch{
+    position:relative;
+    width:44px;
+    height:22px;
+}
+
+.switch input{display:none;}
+
+.slider{
+    position:absolute;
+    inset:0;
+    background:#bbb;
+    border-radius:20px;
+}
+
+.slider:before{
+    content:"";
+    position:absolute;
+    height:16px;
+    width:16px;
+    left:3px;
+    bottom:3px;
+    background:#fff;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+input:checked + .slider{
+    background:var(--primary);
+}
+
+input:checked + .slider:before{
+    transform:translateX(22px);
+}
+
+/* Links */
+.links{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+}
+
+@media(min-width:900px){
+    .links{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+.link-box{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:17px; /* reduced */
+    background:var(--card);
+    border-radius:16px;
+    text-decoration:none;
+    color:var(--text);
+    font-size:17px; /* reduced */
+    font-weight:600;
+    transition:0.25s;
+}
+
+.link-box img{
+    width:34px;
+    height:34px;
+    background:#fff;
+    padding:5px;
+    border-radius:9px;
+}
+
+.link-box:hover{
+    background:var(--accent);
+    transform:translateY(-3px);
+}
+
+/* Cards */
+.card{
+    margin-top:26px;
+    padding:18px;
+    background:var(--card);
+    border-radius:16px;
+}
+
+.card h3{
+    margin-bottom:8px;
+    font-size:1.05rem;
+}
+
+/* Footer */
+footer{
+    margin-top:28px;
+    text-align:center;
+    font-size:13px;
+}
+
+.credit a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+.version{
+    opacity:0.7;
+}
